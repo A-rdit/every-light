@@ -1,13 +1,13 @@
 #!/usr/bin/env node
-// One question: your history with Claude Code as a three-minute film. Everything happens on this computer.
+// Every light: your history with Claude Code as a three-minute film. Everything happens on this computer.
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 import { execSync, spawn } from 'node:child_process';
 import { scan } from '../lib/scan.mjs'; import { facts, archetype } from '../lib/facts.mjs'; import { tell, STYLES } from '../lib/story.mjs'; import { build, moods } from '../lib/build.mjs'; import { person, PEOPLE } from '../lib/demo.mjs';
 
-const HELP = `One question: your history with Claude Code as a three-minute film.
+const HELP = `Every light: your history with Claude Code as a three-minute film.
 
-  one-question                        make the film and open it
-  one-question facts                  show what the film could be about (for you or for Claude)
+  every-light                        make the film and open it
+  every-light facts                  show what the film could be about (for you or for Claude)
 
   --lang sv                 language: ${langs().join(', ')}, or the path to a translated copy of lang/en.json
   --name Alex               the name at the end of the film
@@ -20,7 +20,7 @@ const HELP = `One question: your history with Claude Code as a three-minute film
   --first "Hi Claude"       other first words, or: --first off
   --from 2026-01-01  --to 2026-12-31
   --video post              also make an MP4: post (4:5), wide (16:9), square, story (9:16) or 1280x720. Needs Chrome, ffmpeg and Node 22
-  --out folder              where to put it (default: ~/one-question)
+  --out folder              where to put it (default: ~/every-light)
   --demo maya               try it with a made-up person: ${Object.keys(PEOPLE).join(', ')}
   --fresh                   read the history again instead of using the copy from the last hour
   --no-open                 do not open the browser`;
@@ -44,7 +44,7 @@ const hide = { ...(J.hide || {}) }; for (const h of o.hide) { const [a, ...b] = 
 const style = o.style || J.style; if (style && !STYLES[style]) die(`There is no style "${style}". Choose from ${Object.keys(STYLES).join(', ')}.`);
 const mood = o.mood || J.mood; if (mood && !moods().includes(mood)) die(`There is no mood "${mood}". Choose from ${moods().join(', ')}.`);
 
-const out = path.resolve(o.out || path.join(os.homedir(), 'one-question')); fs.mkdirSync(out, { recursive: true });
+const out = path.resolve(o.out || path.join(os.homedir(), 'every-light')); fs.mkdirSync(out, { recursive: true });
 let R; const cache = path.join(out, '.history.json');
 if (o.demo) { R = person(o.demo); if (!R) die(`There is no made-up person "${o.demo}". Choose from ${Object.keys(PEOPLE).join(', ')}.`); }
 else if (!o.fresh && fs.existsSync(cache) && Date.now() - fs.statSync(cache).mtimeMs < 36e5) R = JSON.parse(fs.readFileSync(cache, 'utf8'));

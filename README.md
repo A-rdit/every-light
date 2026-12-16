@@ -1,4 +1,4 @@
-# One question
+# Every Light
 
 Your history with Claude Code, as a three-minute film with its own soundtrack. Made on your own computer, from your own sessions.
 
@@ -26,27 +26,27 @@ You need [Claude Code](https://claude.com/claude-code) and [Node](https://nodejs
 **With Claude.** Paste this into Claude Code:
 
 ```
-Install the skill from https://github.com/A-rdit/one-question into ~/.claude/skills/one-question and make my film
+Install the skill from https://github.com/A-rdit/every-light into ~/.claude/skills/every-light and make my film
 ```
 
-After that, `/one-question` works in any new session. Claude asks three short questions: your language and name, the moments you want in it, and who will see it.
+After that, `/every-light` works in any new session. Claude asks three short questions: your language and name, the moments you want in it, and who will see it.
 
 **Without Claude.**
 
 ```bash
-git clone https://github.com/A-rdit/one-question
-cd one-question
-node bin/one-question.mjs
+git clone https://github.com/A-rdit/every-light
+cd every-light
+node bin/every-light.mjs
 ```
 
-Curious first? `node bin/one-question.mjs --demo maya` makes the film of someone who does not exist.
+Curious first? `node bin/every-light.mjs --demo maya` makes the film of someone who does not exist.
 
 ## Your language
 
 English, Swedish, Spanish, German, French and Albanian are built in:
 
 ```bash
-node bin/one-question.mjs --lang es
+node bin/every-light.mjs --lang es
 ```
 
 For any other language, ask Claude, or copy [lang/en.json](lang/en.json), translate it and pass its path: `--lang my-language.json`. Pull requests with new languages are welcome.
@@ -68,7 +68,7 @@ Anything the data cannot know goes in a small file:
 ```
 
 ```bash
-node bin/one-question.mjs --journey journey.json
+node bin/every-light.mjs --journey journey.json
 ```
 
 You can also pick a `style` (director, owl, devotee, explorer, maker, newcomer) or a soundtrack: `--mood dawn`, `midnight` or `open`. `--help` lists the rest.
@@ -78,7 +78,7 @@ You can also pick a `style` (director, owl, devotee, explorer, maker, newcomer) 
 Your own film shows your project names, and your session titles when you point at a light. For one that others can see:
 
 ```bash
-node bin/one-question.mjs --share --hide "Acme=Secret Project" --video post
+node bin/every-light.mjs --share --hide "Acme=Secret Project" --video post
 ```
 
 - `--share` turns project names into Project A, B, C, and leaves out session titles and your first words.
@@ -89,7 +89,7 @@ Check it yourself before you post it. Your own words in a journey file are shown
 
 ## Privacy
 
-It reads `~/.claude/projects` and writes to `~/one-question`. It sends nothing anywhere, and neither does the finished film: font, music and data are all inside the one file. A copy of what it read is kept in `~/one-question/.history.json`, so that a second try is quick. It holds project paths, session titles and the first line of each session. Delete it whenever you like.
+It reads `~/.claude/projects` and writes to `~/every-light`. It sends nothing anywhere, and neither does the finished film: font, music and data are all inside the one file. A copy of what it read is kept in `~/every-light/.history.json`, so that a second try is quick. It holds project paths, session titles and the first line of each session. Delete it whenever you like.
 
 ## Good to know
 

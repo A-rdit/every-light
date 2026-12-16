@@ -1,4 +1,4 @@
-/* One question: the film. Everything it shows comes from D, which lib/build.mjs writes into the page. */
+/* Every light: the film. Everything it shows comes from D, which lib/build.mjs writes into the page. */
 const D=__DATA__, PTS="__PTS__", MP3="data:audio/mpeg;base64,__MP3__", E=__SCORE__;
 const $=s=>document.querySelector(s), Q=new URLSearchParams(location.search), TAU=Math.PI*2;
 const cl=(x,a=0,b=1)=>x<a?a:x>b?b:x, mix=(a,b,u)=>a+(b-a)*u, ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)}, eo=x=>1-Math.pow(1-cl(x),4), eio=x=>{x=cl(x);return x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2};

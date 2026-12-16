@@ -1,10 +1,10 @@
 ---
-name: one-question
-description: Makes a three-minute film of someone's own history with Claude Code, with music, in their language, about the moments that mattered to them. Use when someone types /one-question, or asks for their "year with Claude", a "Claude wrapped", a film or video of their Claude history, or wants to share how they work with Claude. Everything runs on their computer.
+name: every-light
+description: Makes a three-minute film of someone's own history with Claude Code, with music, in their language, about the moments that mattered to them. Use when someone types /every-light, or asks for their "year with Claude", a "Claude wrapped", a film or video of their Claude history, or wants to share how they work with Claude. Everything runs on their computer.
 argument-hint: "[language] [anything the film should be about]"
 ---
 
-# One question
+# Every Light
 
 The film is built from real history: one light for every slice of tokens, one soft note for every session. The music has a fixed arc. What happens inside it depends on the person, and the part you add is their own story. Do not skip it: it is the difference between a template and a film about them.
 
@@ -13,7 +13,7 @@ The film is built from real history: one light for every slice of tokens, one so
 ## 1. Read the facts
 
 ```bash
-node "<skill>/bin/one-question.mjs" facts
+node "<skill>/bin/every-light.mjs" facts
 ```
 
 It takes up to a minute or two on a large history. It prints their first words, projects with first and last days, biggest days with session titles, habits, and a suggested style.
@@ -30,7 +30,7 @@ If they say "just make it", build it with the defaults and offer the questions a
 
 ## 3. Write the journey
 
-Save as `journey.json` in their output folder (default `~/one-question/`). Every key is optional.
+Save as `journey.json` in their output folder (default `~/every-light/`). Every key is optional.
 
 ```json
 {
@@ -62,7 +62,7 @@ Save as `journey.json` in their output folder (default `~/one-question/`). Every
 ## 4. Build it and look
 
 ```bash
-node "<skill>/bin/one-question.mjs" --journey "<folder>/journey.json"
+node "<skill>/bin/every-light.mjs" --journey "<folder>/journey.json"
 ```
 
 It opens in the browser. Tell them to turn the sound on and go full screen. After the film they can fly around in it and point at any light.

@@ -3,7 +3,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 import { scan } from '../lib/scan.mjs'; import { facts, archetype, modelName } from '../lib/facts.mjs'; import { tell, shorten, STYLES } from '../lib/story.mjs'; import { person, PEOPLE } from '../lib/demo.mjs'; import { moods } from '../lib/build.mjs';
 
 const dir = new URL('../lang/', import.meta.url), L = Object.fromEntries(fs.readdirSync(dir).map(f => [f.slice(0, -5), JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8'))])), holes = v => (JSON.stringify(v).match(/\{\w+\}/g) || []).sort().join();
-const bin = fileURLToPath(new URL('../bin/one-question.mjs', import.meta.url)), tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'oneq-test-')); test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+const bin = fileURLToPath(new URL('../bin/every-light.mjs', import.meta.url)), tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'everylight-test-')); test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
 const run = (...a) => spawnSync(process.execPath, [bin, ...a, '--no-open'], { encoding: 'utf8', env: { ...process.env, CLAUDE_CONFIG_DIR: path.join(tmp, 'claude') } });
 
 test('every language has every text, with the same blanks to fill in', () => {
