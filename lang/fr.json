@@ -1,0 +1,171 @@
+{
+ "_language": "Français",
+ "_locale": "fr-FR",
+ "title": {
+  "director": "Une question",
+  "owl": "À la nuit tombée",
+  "devotee": "Une seule chose",
+  "explorer": "Partout à la fois",
+  "maker": "Fait main",
+  "newcomer": "Premier jour"
+ },
+ "intro": "{name}, chaque lumière de ce film est réelle. Il est fait de tes propres sessions avec Claude.",
+ "play": "Lire avec le son",
+ "hint": "Trois minutes. À voir en plein écran, avec un casque.",
+ "again": "Revoir",
+ "fly": "Voler à l'intérieur",
+ "poster": "Enregistrer l'affiche",
+ "back": "Retour",
+ "views": {
+  "range": "Jours",
+  "clock": "Horloge",
+  "wall": "Calendrier",
+  "gal": "Projets",
+  "planet": "Orbites",
+  "fleet": "Sessions"
+ },
+ "untitled": "Session sans titre",
+ "tip_tokens": "{n} tokens",
+ "tip_helpers": "{n} assistants",
+ "everything": "Tout le reste",
+ "started": [
+  "Tout a commencé par",
+  "une question."
+ ],
+ "another": [
+  "Puis tu en as posé",
+  "une autre."
+ ],
+ "days": [
+  "{n} jours,",
+  "côte à côte."
+ ],
+ "sessions": "sessions",
+ "hours": "heures avec Claude, enroulées autour d'une seule horloge",
+ "hours_none": [
+  "Aucune heure du jour",
+  "n'est restée vide."
+ ],
+ "hours_night": [
+  "Une grande partie s'est passée",
+  "à la nuit tombée."
+ ],
+ "hours_morning": [
+  "Tu t'y mettais",
+  "avant le petit-déjeuner."
+ ],
+ "hours_busy": [
+  "Tu revenais toujours",
+  "vers {h}."
+ ],
+ "busiest": "Heure la plus active : {h}",
+ "midnight": "Minuit",
+ "noon": "Midi",
+ "streak": "jours d'affilée avec Claude",
+ "streak2": [
+  "Pas un seul jour de repos.",
+  "C'est ton record."
+ ],
+ "projects": "{n} projets",
+ "project_top": [
+  "À lui seul, {project}",
+  "a brûlé {t}."
+ ],
+ "project_one": "Un projet.",
+ "project_one2": [
+  "{project} a eu",
+  "presque tout."
+ ],
+ "model": "du total a tourné sur {model}",
+ "others": [
+  "{n} autres modèles",
+  "lui ont tenu compagnie."
+ ],
+ "others_one": [
+  "{model}",
+  "lui a tenu compagnie."
+ ],
+ "tool": "de tout ce que Claude a fait : {tool}",
+ "tools_rest": [
+  "{n} autres outils",
+  "ont fait le reste."
+ ],
+ "bigday": [
+  "{date}.",
+  "Ta plus grande journée."
+ ],
+ "bigday2": [
+  "{t}",
+  "avant minuit."
+ ],
+ "bigsessions": "sessions lancées",
+ "stop": [
+  "Tu as cessé",
+  "de demander."
+ ],
+ "direct": [
+  "Tu as commencé",
+  "à diriger."
+ ],
+ "helpers": "assistants, envoyés par tes sessions",
+ "peak": "sessions au travail en même temps, à ton sommet",
+ "solo": [
+  "Tu as continué",
+  "à demander."
+ ],
+ "solo2": [
+  "Claude a continué",
+  "à répondre."
+ ],
+ "prompts": "messages de ta part",
+ "moves": "actions de Claude pour y répondre",
+ "lights": "{n} lumières",
+ "each": "Chacune vaut {t}.",
+ "words": [
+  "Seules ces {n} sont",
+  "des mots écrits par Claude."
+ ],
+ "novels": [
+  "Cela fait quand même",
+  "environ {n} romans."
+ ],
+ "most": [
+  "La plupart de ceux qui créent",
+  "avec Claude sont là-dedans."
+ ],
+ "here": [
+  "Toi, tu es",
+  "ici, dehors."
+ ],
+ "top": "Top {n} %",
+ "topnote": "Une estimation d'après le chiffre d'Anthropic pour les utilisateurs en entreprise : 90 % restent sous 30 dollars par jour. Ta journée typique : environ {d} dollars aux tarifs de l'API.",
+ "stop90": "90 % d'entre eux s'arrêtent ici",
+ "wall": [
+  "{n} jours sur {m}",
+  "avec Claude."
+ ],
+ "wall2": [
+  "Voilà à quoi ressemble",
+  "une habitude."
+ ],
+ "cut_streak": "{n} jours d'affilée, sans repos",
+ "cut_lines": "{n} lignes écrites",
+ "cut_pages": "{n} pages web lues",
+ "cut_commits": "{n} commits",
+ "cut_right": "« Tu as tout à fait raison. »",
+ "cut_right1": "Claude te l'a dit exactement une fois.",
+ "cut_rightn": "Claude te l'a dit {n} fois.",
+ "cut_please": "Tu as dit s'il te plaît {n} fois",
+ "cut_gap": "La plus longue pause : {n} jours",
+ "cut_prompts": "{n} messages envoyés",
+ "end_sessions": "{n} sessions.",
+ "end_days": "jours actifs",
+ "end_hours": "heures avec Claude",
+ "end_helpers": "assistants envoyés",
+ "end_prompts": "messages envoyés",
+ "end_tokens": "tokens",
+ "posterline": "Mon {year} avec Claude",
+ "made": "Fait par",
+ "tokens": "{n} tokens",
+ "tokens_de": "{n} de tokens"
+}

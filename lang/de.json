@@ -1,0 +1,171 @@
+{
+ "_language": "Deutsch",
+ "_locale": "de-DE",
+ "title": {
+  "director": "Eine Frage",
+  "owl": "Nach Einbruch der Nacht",
+  "devotee": "Nur eine Sache",
+  "explorer": "Überall zugleich",
+  "maker": "Handarbeit",
+  "newcomer": "Tag eins"
+ },
+ "intro": "{name}, jedes Licht in diesem Film ist echt. Er besteht aus deinen eigenen Sitzungen mit Claude.",
+ "play": "Mit Ton abspielen",
+ "hint": "Drei Minuten. Am besten im Vollbild und mit Kopfhörern.",
+ "again": "Noch einmal",
+ "fly": "Darin herumfliegen",
+ "poster": "Poster speichern",
+ "back": "Zurück",
+ "views": {
+  "range": "Tage",
+  "clock": "Uhr",
+  "wall": "Kalender",
+  "gal": "Projekte",
+  "planet": "Umlaufbahnen",
+  "fleet": "Sitzungen"
+ },
+ "untitled": "Sitzung ohne Titel",
+ "tip_tokens": "{n} Tokens",
+ "tip_helpers": "{n} Helfer",
+ "everything": "Alles andere",
+ "started": [
+  "Es begann mit",
+  "einer Frage."
+ ],
+ "another": [
+  "Dann hast du",
+  "noch eine gestellt."
+ ],
+ "days": [
+  "{n} Tage,",
+  "Seite an Seite."
+ ],
+ "sessions": "Sitzungen",
+ "hours": "Stunden mit Claude, um eine einzige Uhr gewickelt",
+ "hours_none": [
+  "Keine Stunde des Tages",
+  "hast du ausgelassen."
+ ],
+ "hours_night": [
+  "So vieles davon",
+  "geschah nach Einbruch der Nacht."
+ ],
+ "hours_morning": [
+  "Du warst schon",
+  "vor dem Frühstück dabei."
+ ],
+ "hours_busy": [
+  "Du kamst immer wieder",
+  "gegen {h}."
+ ],
+ "busiest": "Aktivste Stunde: {h}",
+ "midnight": "Mitternacht",
+ "noon": "Mittag",
+ "streak": "Tage am Stück mit Claude",
+ "streak2": [
+  "Kein einziger freier Tag.",
+  "Das ist dein Rekord."
+ ],
+ "projects": "{n} Projekte",
+ "project_top": [
+  "Allein {project}",
+  "verbrannte {t}."
+ ],
+ "project_one": "Ein Projekt.",
+ "project_one2": [
+  "{project} bekam",
+  "fast alles."
+ ],
+ "model": "davon lief auf {model}",
+ "others": [
+  "{n} andere Modelle",
+  "leisteten ihm Gesellschaft."
+ ],
+ "others_one": [
+  "{model}",
+  "leistete ihm Gesellschaft."
+ ],
+ "tool": "von allem, was Claude tat: {tool}",
+ "tools_rest": [
+  "{n} andere Werkzeuge",
+  "erledigten den Rest."
+ ],
+ "bigday": [
+  "{date}.",
+  "Dein größter Tag."
+ ],
+ "bigday2": [
+  "{t}",
+  "vor Mitternacht."
+ ],
+ "bigsessions": "Sitzungen gestartet",
+ "stop": [
+  "Du hast aufgehört",
+  "zu fragen."
+ ],
+ "direct": [
+  "Du hast angefangen,",
+  "Regie zu führen."
+ ],
+ "helpers": "Helfer, losgeschickt von deinen Sitzungen",
+ "peak": "Sitzungen gleichzeitig am Werk, auf deinem Höhepunkt",
+ "solo": [
+  "Du hast weiter",
+  "gefragt."
+ ],
+ "solo2": [
+  "Claude hat weiter",
+  "geantwortet."
+ ],
+ "prompts": "Nachrichten von dir",
+ "moves": "Schritte, mit denen Claude antwortete",
+ "lights": "{n} Lichter",
+ "each": "Jedes davon sind {t}.",
+ "words": [
+  "Nur diese {n} sind",
+  "Worte, die Claude schrieb."
+ ],
+ "novels": [
+  "Das sind immer noch",
+  "etwa {n} Romane."
+ ],
+ "most": [
+  "Die meisten, die mit Claude",
+  "bauen, sind hier drin."
+ ],
+ "here": [
+  "Du bist",
+  "hier draußen."
+ ],
+ "top": "Top {n} %",
+ "topnote": "Eine Schätzung nach Anthropics Zahl für Geschäftskunden: 90 % bleiben unter 30 Dollar am Tag. Dein typischer Tag: etwa {d} Dollar zu API-Preisen.",
+ "stop90": "90 % von ihnen enden hier",
+ "wall": [
+  "{n} von {m} Tagen",
+  "mit Claude."
+ ],
+ "wall2": [
+  "So sieht",
+  "eine Gewohnheit aus."
+ ],
+ "cut_streak": "{n} Tage am Stück, kein freier",
+ "cut_lines": "{n} geschriebene Zeilen",
+ "cut_pages": "{n} gelesene Webseiten",
+ "cut_commits": "{n} Commits",
+ "cut_right": "„Du hast völlig recht.“",
+ "cut_right1": "Das hat Claude dir genau einmal gesagt.",
+ "cut_rightn": "Das hat Claude dir {n}-mal gesagt.",
+ "cut_please": "Du hast {n}-mal bitte gesagt",
+ "cut_gap": "Längste Pause: {n} Tage",
+ "cut_prompts": "{n} gesendete Nachrichten",
+ "end_sessions": "{n} Sitzungen.",
+ "end_days": "aktive Tage",
+ "end_hours": "Stunden mit Claude",
+ "end_helpers": "losgeschickte Helfer",
+ "end_prompts": "gesendete Nachrichten",
+ "end_tokens": "Tokens",
+ "posterline": "Mein {year} mit Claude",
+ "made": "Gemacht von",
+ "tokens": "{n} Tokens",
+ "tokens_de": "{n} Tokens"
+}

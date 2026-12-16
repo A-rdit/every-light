@@ -1,0 +1,6 @@
+node_modules/
+.history.json
+journey.json
+*.mp4
+*.wav
+.DS_Store

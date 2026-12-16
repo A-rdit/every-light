@@ -1,0 +1,171 @@
+{
+ "_language": "English",
+ "_locale": "en-US",
+ "title": {
+  "director": "One question",
+  "owl": "After dark",
+  "devotee": "One thing",
+  "explorer": "Everywhere at once",
+  "maker": "Hands on",
+  "newcomer": "Day one"
+ },
+ "intro": "{name}, every light in this film is real. It was made from your own sessions with Claude.",
+ "play": "Play, sound on",
+ "hint": "Three minutes. Best in full screen, with headphones.",
+ "again": "Watch again",
+ "fly": "Fly around in it",
+ "poster": "Save poster",
+ "back": "Back",
+ "views": {
+  "range": "Days",
+  "clock": "Clock",
+  "wall": "Calendar",
+  "gal": "Projects",
+  "planet": "Orbits",
+  "fleet": "Sessions"
+ },
+ "untitled": "Untitled session",
+ "tip_tokens": "{n} tokens",
+ "tip_helpers": "{n} helpers",
+ "everything": "Everything else",
+ "started": [
+  "It started with",
+  "one question."
+ ],
+ "another": [
+  "Then you asked",
+  "another."
+ ],
+ "days": [
+  "{n} days,",
+  "side by side."
+ ],
+ "sessions": "sessions",
+ "hours": "hours with Claude, wound around one clock",
+ "hours_none": [
+  "There is no hour",
+  "you left empty."
+ ],
+ "hours_night": [
+  "So much of it",
+  "happened after dark."
+ ],
+ "hours_morning": [
+  "You were at it",
+  "before breakfast."
+ ],
+ "hours_busy": [
+  "You kept coming back",
+  "around {h}."
+ ],
+ "busiest": "Busiest hour: {h}",
+ "midnight": "Midnight",
+ "noon": "Noon",
+ "streak": "days in a row with Claude",
+ "streak2": [
+  "Not one day off.",
+  "That is your record."
+ ],
+ "projects": "{n} projects",
+ "project_top": [
+  "{project} alone",
+  "burned {t}."
+ ],
+ "project_one": "One project.",
+ "project_one2": [
+  "{project} got",
+  "almost everything."
+ ],
+ "model": "of it ran on {model}",
+ "others": [
+  "{n} other models",
+  "kept it company."
+ ],
+ "others_one": [
+  "{model}",
+  "kept it company."
+ ],
+ "tool": "of every move Claude made: {tool}",
+ "tools_rest": [
+  "{n} other tools",
+  "did the rest."
+ ],
+ "bigday": [
+  "{date}.",
+  "Your biggest day."
+ ],
+ "bigday2": [
+  "{t}",
+  "before midnight."
+ ],
+ "bigsessions": "sessions started",
+ "stop": [
+  "You stopped",
+  "asking."
+ ],
+ "direct": [
+  "You started",
+  "directing."
+ ],
+ "helpers": "helpers, sent out by your sessions",
+ "peak": "sessions working at the same moment, at your peak",
+ "solo": [
+  "You kept",
+  "asking."
+ ],
+ "solo2": [
+  "Claude kept",
+  "answering."
+ ],
+ "prompts": "messages from you",
+ "moves": "moves Claude made to answer them",
+ "lights": "{n} lights",
+ "each": "Each one is {t}.",
+ "words": [
+  "Only these {n} are",
+  "words Claude wrote."
+ ],
+ "novels": [
+  "That is still about",
+  "{n} novels."
+ ],
+ "most": [
+  "Most people who build",
+  "with Claude are in here."
+ ],
+ "here": [
+  "You are",
+  "out here."
+ ],
+ "top": "Top {n}%",
+ "topnote": "An estimate, from Anthropic's figure for business users: 90% stay under $30 a day. Your typical day: about ${d} at API prices.",
+ "stop90": "90% of them stop here",
+ "wall": [
+  "{n} days out of {m}",
+  "had Claude in them."
+ ],
+ "wall2": [
+  "This is what",
+  "a habit looks like."
+ ],
+ "cut_streak": "{n} days in a row, no day off",
+ "cut_lines": "{n} lines written",
+ "cut_pages": "{n} web pages read",
+ "cut_commits": "{n} commits",
+ "cut_right": "“You're absolutely right.”",
+ "cut_right1": "Claude told you that exactly once.",
+ "cut_rightn": "Claude told you that {n} times.",
+ "cut_please": "You said please {n} times",
+ "cut_gap": "Longest break: {n} days",
+ "cut_prompts": "{n} messages sent",
+ "end_sessions": "{n} sessions.",
+ "end_days": "days at it",
+ "end_hours": "hours with Claude",
+ "end_helpers": "helpers sent out",
+ "end_prompts": "messages sent",
+ "end_tokens": "tokens",
+ "posterline": "My {year} with Claude",
+ "made": "Made by",
+ "tokens": "{n} tokens",
+ "tokens_de": "{n} tokens"
+}

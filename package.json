@@ -1,0 +1,12 @@
+{
+  "name": "one-question",
+  "version": "1.0.0",
+  "description": "Your history with Claude Code as a three-minute film, made on your own computer.",
+  "type": "module",
+  "bin": { "one-question": "bin/one-question.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "files": ["bin", "lib", "film", "lang", "SKILL.md"],
+  "license": "MIT",
+  "author": "Contingo (https://contingo.se)"
+}

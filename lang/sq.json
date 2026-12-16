@@ -1,0 +1,171 @@
+{
+ "_language": "Shqip",
+ "_locale": "sq-AL",
+ "title": {
+  "director": "Një pyetje",
+  "owl": "Pasi bie nata",
+  "devotee": "Vetëm një gjë",
+  "explorer": "Kudo njëherësh",
+  "maker": "Me duart e tua",
+  "newcomer": "Dita e parë"
+ },
+ "intro": "{name}, çdo dritë në këtë film është e vërtetë. Është bërë nga sesionet e tua me Claude.",
+ "play": "Luaje me zë",
+ "hint": "Tri minuta. Më mirë në ekran të plotë dhe me kufje.",
+ "again": "Shihe përsëri",
+ "fly": "Fluturo brenda",
+ "poster": "Ruaj posterin",
+ "back": "Kthehu",
+ "views": {
+  "range": "Ditët",
+  "clock": "Ora",
+  "wall": "Kalendari",
+  "gal": "Projektet",
+  "planet": "Orbitat",
+  "fleet": "Sesionet"
+ },
+ "untitled": "Sesion pa titull",
+ "tip_tokens": "{n} tokenë",
+ "tip_helpers": "{n} ndihmës",
+ "everything": "Gjithçka tjetër",
+ "started": [
+  "Filloi me",
+  "një pyetje."
+ ],
+ "another": [
+  "Pastaj bëre",
+  "edhe një."
+ ],
+ "days": [
+  "{n} ditë,",
+  "krah për krah."
+ ],
+ "sessions": "sesione",
+ "hours": "orë me Claude, të mbështjella rreth një ore të vetme",
+ "hours_none": [
+  "Nuk ka asnjë orë",
+  "që e le bosh."
+ ],
+ "hours_night": [
+  "Një pjesë e madhe ndodhi",
+  "pasi ra nata."
+ ],
+ "hours_morning": [
+  "Ishe në punë",
+  "para mëngjesit."
+ ],
+ "hours_busy": [
+  "Gjithmonë ktheheshe",
+  "rreth orës {h}."
+ ],
+ "busiest": "Ora më e ngarkuar: {h}",
+ "midnight": "Mesnatë",
+ "noon": "Mesditë",
+ "streak": "ditë rresht me Claude",
+ "streak2": [
+  "Asnjë ditë pushim.",
+  "Ky është rekordi yt."
+ ],
+ "projects": "{n} projekte",
+ "project_top": [
+  "Vetëm {project}",
+  "dogji {t}."
+ ],
+ "project_one": "Një projekt.",
+ "project_one2": [
+  "{project} mori",
+  "pothuajse gjithçka."
+ ],
+ "model": "e të gjithave punoi me {model}",
+ "others": [
+  "{n} modele të tjera",
+  "i bënë shoqëri."
+ ],
+ "others_one": [
+  "{model}",
+  "i bëri shoqëri."
+ ],
+ "tool": "e çdo veprimi të Claude: {tool}",
+ "tools_rest": [
+  "{n} vegla të tjera",
+  "bënë pjesën tjetër."
+ ],
+ "bigday": [
+  "{date}.",
+  "Dita jote më e madhe."
+ ],
+ "bigday2": [
+  "{t}",
+  "para mesnate."
+ ],
+ "bigsessions": "sesione të nisura",
+ "stop": [
+  "Pushove së",
+  "pyeturi."
+ ],
+ "direct": [
+  "Fillove të",
+  "drejtosh."
+ ],
+ "helpers": "ndihmës, të dërguar nga sesionet e tua",
+ "peak": "sesione në punë njëkohësisht, në kulmin tënd",
+ "solo": [
+  "Vazhdove",
+  "të pyesje."
+ ],
+ "solo2": [
+  "Claude vazhdoi",
+  "të përgjigjej."
+ ],
+ "prompts": "mesazhe nga ti",
+ "moves": "veprime të Claude për t'u përgjigjur",
+ "lights": "{n} drita",
+ "each": "Secila është {t}.",
+ "words": [
+  "Vetëm këto {n} janë",
+  "fjalë që shkroi Claude."
+ ],
+ "novels": [
+  "Prapëseprapë janë rreth",
+  "{n} romane."
+ ],
+ "most": [
+  "Shumica që ndërtojnë",
+  "me Claude janë këtu brenda."
+ ],
+ "here": [
+  "Ti je",
+  "këtu jashtë."
+ ],
+ "top": "Top {n} %",
+ "topnote": "Një vlerësim sipas shifrës së Anthropic për përdoruesit e bizneseve: 90 % qëndrojnë nën 30 dollarë në ditë. Dita jote tipike: rreth {d} dollarë me çmimet e API-së.",
+ "stop90": "90 % e tyre ndalen këtu",
+ "wall": [
+  "{n} ditë nga {m}",
+  "kishin Claude."
+ ],
+ "wall2": [
+  "Kështu duket",
+  "një zakon."
+ ],
+ "cut_streak": "{n} ditë rresht, pa pushim",
+ "cut_lines": "{n} rreshta të shkruar",
+ "cut_pages": "{n} faqe interneti të lexuara",
+ "cut_commits": "{n} commit-e",
+ "cut_right": "„Ke plotësisht të drejtë.“",
+ "cut_right1": "Claude ta tha saktësisht një herë.",
+ "cut_rightn": "Claude ta tha {n} herë.",
+ "cut_please": "The të lutem {n} herë",
+ "cut_gap": "Pushimi më i gjatë: {n} ditë",
+ "cut_prompts": "{n} mesazhe të dërguara",
+ "end_sessions": "{n} sesione.",
+ "end_days": "ditë aktive",
+ "end_hours": "orë me Claude",
+ "end_helpers": "ndihmës të dërguar",
+ "end_prompts": "mesazhe të dërguara",
+ "end_tokens": "tokenë",
+ "posterline": "{year} im me Claude",
+ "made": "Bërë nga",
+ "tokens": "{n} tokenë",
+ "tokens_de": "{n} tokenë"
+}

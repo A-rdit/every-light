@@ -1,0 +1,171 @@
+{
+ "_language": "Español",
+ "_locale": "es-ES",
+ "title": {
+  "director": "Una pregunta",
+  "owl": "Cuando cae la noche",
+  "devotee": "Una sola cosa",
+  "explorer": "En todas partes a la vez",
+  "maker": "Manos a la obra",
+  "newcomer": "El primer día"
+ },
+ "intro": "{name}, cada luz de esta película es real. Está hecha con tus propias sesiones con Claude.",
+ "play": "Ver con sonido",
+ "hint": "Tres minutos. Mejor a pantalla completa y con auriculares.",
+ "again": "Ver otra vez",
+ "fly": "Volar por dentro",
+ "poster": "Guardar póster",
+ "back": "Volver",
+ "views": {
+  "range": "Días",
+  "clock": "Reloj",
+  "wall": "Calendario",
+  "gal": "Proyectos",
+  "planet": "Órbitas",
+  "fleet": "Sesiones"
+ },
+ "untitled": "Sesión sin título",
+ "tip_tokens": "{n} tokens",
+ "tip_helpers": "{n} ayudantes",
+ "everything": "Todo lo demás",
+ "started": [
+  "Empezó con",
+  "una pregunta."
+ ],
+ "another": [
+  "Después hiciste",
+  "otra."
+ ],
+ "days": [
+  "{n} días,",
+  "uno al lado del otro."
+ ],
+ "sessions": "sesiones",
+ "hours": "horas con Claude, enrolladas en un solo reloj",
+ "hours_none": [
+  "No hay ninguna hora",
+  "que dejaras vacía."
+ ],
+ "hours_night": [
+  "Gran parte ocurrió",
+  "cuando ya era de noche."
+ ],
+ "hours_morning": [
+  "Ya estabas en ello",
+  "antes del desayuno."
+ ],
+ "hours_busy": [
+  "Siempre volvías",
+  "hacia las {h}."
+ ],
+ "busiest": "Tu hora más activa: {h}",
+ "midnight": "Medianoche",
+ "noon": "Mediodía",
+ "streak": "días seguidos con Claude",
+ "streak2": [
+  "Ni un día libre.",
+  "Es tu récord."
+ ],
+ "projects": "{n} proyectos",
+ "project_top": [
+  "Solo {project}",
+  "quemó {t}."
+ ],
+ "project_one": "Un proyecto.",
+ "project_one2": [
+  "{project} se llevó",
+  "casi todo."
+ ],
+ "model": "de todo corrió en {model}",
+ "others": [
+  "Otros {n} modelos",
+  "le hicieron compañía."
+ ],
+ "others_one": [
+  "{model}",
+  "le hizo compañía."
+ ],
+ "tool": "de cada paso que dio Claude: {tool}",
+ "tools_rest": [
+  "Otras {n} herramientas",
+  "hicieron el resto."
+ ],
+ "bigday": [
+  "{date}.",
+  "Tu día más grande."
+ ],
+ "bigday2": [
+  "{t}",
+  "antes de medianoche."
+ ],
+ "bigsessions": "sesiones iniciadas",
+ "stop": [
+  "Dejaste de",
+  "preguntar."
+ ],
+ "direct": [
+  "Empezaste a",
+  "dirigir."
+ ],
+ "helpers": "ayudantes, enviados por tus sesiones",
+ "peak": "sesiones trabajando a la vez, en tu momento más alto",
+ "solo": [
+  "Seguiste",
+  "preguntando."
+ ],
+ "solo2": [
+  "Claude siguió",
+  "respondiendo."
+ ],
+ "prompts": "mensajes tuyos",
+ "moves": "pasos que dio Claude para responderlos",
+ "lights": "{n} luces",
+ "each": "Cada una es {t}.",
+ "words": [
+  "Solo estas {n} son",
+  "palabras que escribió Claude."
+ ],
+ "novels": [
+  "Aun así, son unas",
+  "{n} novelas."
+ ],
+ "most": [
+  "La mayoría de quienes crean",
+  "con Claude están aquí dentro."
+ ],
+ "here": [
+  "Tú estás",
+  "aquí fuera."
+ ],
+ "top": "Top {n} %",
+ "topnote": "Una estimación a partir de la cifra de Anthropic para usuarios de empresa: el 90 % gasta menos de 30 dólares al día. Tu día típico: unos {d} dólares a precios de API.",
+ "stop90": "El 90 % se queda aquí",
+ "wall": [
+  "{n} días de {m}",
+  "tuvieron a Claude dentro."
+ ],
+ "wall2": [
+  "Así se ve",
+  "una costumbre."
+ ],
+ "cut_streak": "{n} días seguidos, sin descanso",
+ "cut_lines": "{n} líneas escritas",
+ "cut_pages": "{n} páginas web leídas",
+ "cut_commits": "{n} commits",
+ "cut_right": "«Tienes toda la razón.»",
+ "cut_right1": "Claude te lo dijo exactamente una vez.",
+ "cut_rightn": "Claude te lo dijo {n} veces.",
+ "cut_please": "Dijiste por favor {n} veces",
+ "cut_gap": "La pausa más larga: {n} días",
+ "cut_prompts": "{n} mensajes enviados",
+ "end_sessions": "{n} sesiones.",
+ "end_days": "días activos",
+ "end_hours": "horas con Claude",
+ "end_helpers": "ayudantes enviados",
+ "end_prompts": "mensajes enviados",
+ "end_tokens": "tokens",
+ "posterline": "Mi {year} con Claude",
+ "made": "Hecho por",
+ "tokens": "{n} tokens",
+ "tokens_de": "{n} de tokens"
+}

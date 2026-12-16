@@ -1,0 +1,171 @@
+{
+ "_language": "Svenska",
+ "_locale": "sv-SE",
+ "title": {
+  "director": "En fråga",
+  "owl": "Efter mörkrets inbrott",
+  "devotee": "En enda sak",
+  "explorer": "Överallt på en gång",
+  "maker": "Egna händer",
+  "newcomer": "Dag ett"
+ },
+ "intro": "{name}, varje ljus i filmen är på riktigt. Den är gjord av dina egna sessioner med Claude.",
+ "play": "Spela med ljud",
+ "hint": "Tre minuter. Bäst i helskärm och med hörlurar.",
+ "again": "Se igen",
+ "fly": "Flyg runt i den",
+ "poster": "Spara affisch",
+ "back": "Tillbaka",
+ "views": {
+  "range": "Dagar",
+  "clock": "Klocka",
+  "wall": "Kalender",
+  "gal": "Projekt",
+  "planet": "Banor",
+  "fleet": "Sessioner"
+ },
+ "untitled": "Session utan namn",
+ "tip_tokens": "{n} tokens",
+ "tip_helpers": "{n} hjälpare",
+ "everything": "Allt annat",
+ "started": [
+  "Det började med",
+  "en fråga."
+ ],
+ "another": [
+  "Sedan ställde du",
+  "en till."
+ ],
+ "days": [
+  "{n} dagar,",
+  "sida vid sida."
+ ],
+ "sessions": "sessioner",
+ "hours": "timmar med Claude, lindade runt en klocka",
+ "hours_none": [
+  "Ingen timme på dygnet",
+  "lämnade du tom."
+ ],
+ "hours_night": [
+  "En stor del av det",
+  "hände efter mörkrets inbrott."
+ ],
+ "hours_morning": [
+  "Du var i gång",
+  "före frukost."
+ ],
+ "hours_busy": [
+  "Du kom alltid tillbaka",
+  "runt {h}."
+ ],
+ "busiest": "Livligaste timmen: {h}",
+ "midnight": "Midnatt",
+ "noon": "Mitt på dagen",
+ "streak": "dagar i rad med Claude",
+ "streak2": [
+  "Inte en enda ledig dag.",
+  "Det är ditt rekord."
+ ],
+ "projects": "{n} projekt",
+ "project_top": [
+  "{project} ensamt",
+  "brände {t}."
+ ],
+ "project_one": "Ett projekt.",
+ "project_one2": [
+  "{project} fick",
+  "nästan allt."
+ ],
+ "model": "av allt kördes på {model}",
+ "others": [
+  "{n} andra modeller",
+  "höll den sällskap."
+ ],
+ "others_one": [
+  "{model}",
+  "höll den sällskap."
+ ],
+ "tool": "av allt Claude gjorde: {tool}",
+ "tools_rest": [
+  "{n} andra verktyg",
+  "skötte resten."
+ ],
+ "bigday": [
+  "{date}.",
+  "Din största dag."
+ ],
+ "bigday2": [
+  "{t}",
+  "före midnatt."
+ ],
+ "bigsessions": "sessioner startade",
+ "stop": [
+  "Du slutade",
+  "fråga."
+ ],
+ "direct": [
+  "Du började",
+  "regissera."
+ ],
+ "helpers": "hjälpare, utskickade av dina sessioner",
+ "peak": "sessioner i arbete samtidigt, som mest",
+ "solo": [
+  "Du fortsatte",
+  "fråga."
+ ],
+ "solo2": [
+  "Claude fortsatte",
+  "svara."
+ ],
+ "prompts": "meddelanden från dig",
+ "moves": "steg som Claude tog för att svara",
+ "lights": "{n} ljus",
+ "each": "Vart och ett är {t}.",
+ "words": [
+  "Bara de här {n} är",
+  "ord som Claude skrev."
+ ],
+ "novels": [
+  "Det är ändå ungefär",
+  "{n} romaner."
+ ],
+ "most": [
+  "De flesta som bygger",
+  "med Claude finns här inne."
+ ],
+ "here": [
+  "Du är",
+  "här ute."
+ ],
+ "top": "Topp {n} %",
+ "topnote": "En uppskattning utifrån Anthropics siffra för företagsanvändare: 90 % ligger under 30 dollar per dag. Din typiska dag: omkring {d} dollar i API-priser.",
+ "stop90": "90 % av dem stannar här",
+ "wall": [
+  "{n} dagar av {m}",
+  "hade Claude i sig."
+ ],
+ "wall2": [
+  "Så här ser",
+  "en vana ut."
+ ],
+ "cut_streak": "{n} dagar i rad, ingen ledig",
+ "cut_lines": "{n} skrivna rader",
+ "cut_pages": "{n} lästa webbsidor",
+ "cut_commits": "{n} commits",
+ "cut_right": "”Du har helt rätt.”",
+ "cut_right1": "Det sa Claude till dig exakt en gång.",
+ "cut_rightn": "Det sa Claude till dig {n} gånger.",
+ "cut_please": "Du sa snälla {n} gånger",
+ "cut_gap": "Längsta pausen: {n} dagar",
+ "cut_prompts": "{n} skickade meddelanden",
+ "end_sessions": "{n} sessioner.",
+ "end_days": "aktiva dagar",
+ "end_hours": "timmar med Claude",
+ "end_helpers": "utskickade hjälpare",
+ "end_prompts": "skickade meddelanden",
+ "end_tokens": "tokens",
+ "posterline": "Mitt {year} med Claude",
+ "made": "Gjord av",
+ "tokens": "{n} tokens",
+ "tokens_de": "{n} tokens"
+}
